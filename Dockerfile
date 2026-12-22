@@ -3,7 +3,7 @@ FROM mcr.microsoft.com/playwright:v1.49.1-noble
 WORKDIR /app
 
 COPY package.json ./
-RUN npm ci --omit=dev
+RUN npm install --omit=dev
 
 COPY server.mjs ./
 
